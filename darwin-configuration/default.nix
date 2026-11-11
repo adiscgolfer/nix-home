@@ -13,6 +13,7 @@
     onActivation.cleanup = "zap"; # removes casks/brews/taps not listed here
 
     taps = [
+      "hashicorp/tap"
       "ngrok/ngrok"
       "supabase/tap"
     ];
@@ -32,7 +33,7 @@
       "awscli"
       "node"
       "supabase/tap/supabase"
-      "terraform"
+      "hashicorp/tap/terraform"
     ];
   };
 
