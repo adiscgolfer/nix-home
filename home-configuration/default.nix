@@ -38,10 +38,8 @@
     includes = [
       {
         condition = "gitdir:~/projects/work/";
-        contents = {
-          user.email = "work@company.com";
-          github.user = "work-github-username";
-        };
+        # Local file, not in this repo. Git skips it if it doesn't exist.
+        path = "~/.config/git/work.inc";
       }
     ];
     lfs.enable = true;

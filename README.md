@@ -126,6 +126,18 @@ export GITHUB_TOKEN="ghp_..."
 export SOME_API_KEY="..."
 ```
 
+### Work git identity (optional)
+
+Repos under `~/projects/work/` also read `~/.config/git/work.inc`, which stays out of this repo. Without it, commits there use the default identity from `home-configuration/default.nix`.
+
+```ini
+# Example contents of ~/.config/git/work.inc
+[user]
+	email = you@company.com
+[github]
+	user = your-work-username
+```
+
 ---
 
 ## Step 7 — Enter the devshell for day-to-day use
