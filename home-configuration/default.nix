@@ -6,6 +6,7 @@
   ];
 
   imports = [
+    ./airpods.nix
     ./zsh.nix
     ./colima.nix
     ./dev-tools.nix
@@ -20,6 +21,8 @@
   ];
 
   programs.home-manager.enable = true;
+
+  programs.airpods.enable = true;
 
   home.homeDirectory = "/Users/${config.home.username}";
 
